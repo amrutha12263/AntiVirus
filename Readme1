@@ -1,0 +1,111 @@
+ Project Overview — “DefenX Antivirus"
+
+**DefenX Antivirus** is a **Python-based GUI antivirus simulator** built using `Tkinter`.
+It detects suspicious files using a **hash-based malware detection algorithm** combined with **simple signature matching**.
+The goal of this project is to **demonstrate how an antivirus engine works conceptually** — scanning files, comparing against known malware hashes, and removing threats — all through a **hacker-themed animated interface**.
+
+---
+
+## 🛡️ **Key Features**
+
+✅ **Modern Hacker-Themed UI**
+
+* Dark interface with neon-green animated progress bar.
+* Interactive buttons and scanning feedback.
+
+✅ **Splash / Welcome Screen**
+
+* Displays a stylish loading screen:
+  *“Developed with ❤️ by Rupesh Kumar”*
+
+✅ **Hash-Based Malware Detection**
+
+* Calculates SHA256 hash for every scanned file.
+* Compares hashes against a loaded JSON malware hash database.
+
+✅ **Signature-Based Detection**
+
+* Detects files containing common malicious keywords like “virus”, “trojan”, “malware”, etc.
+
+✅ **Whitelist Protection**
+
+* Skip safe or system files to avoid accidental deletion.
+
+✅ **Infected File Deletion**
+
+* One-click “Delete Infected” option with safety checks.
+
+✅ **Dynamic Progress Bar**
+
+* Animated hacker-style progress effect with scanning percentage below.
+
+✅ **Custom Malware Hash Database**
+
+* Import your own hash DB (`.json`) or generate a sample one using the menu.
+
+---
+
+## ⚙️ **Tech Stack**
+
+| Component          | Description                                                  |
+| ------------------ | ------------------------------------------------------------ |
+| **Language**       | Python 3.x                                                   |
+| **GUI Framework**  | Tkinter                                                      |
+| **Core Modules**   | `hashlib`, `os`, `json`, `threading`, `time`, `tkinter`      |
+| **Algorithm Used** | SHA256 Hash-Based Malware Detection + Keyword Signature Scan |
+
+---
+
+## 🚀 **How It Works**
+
+1. Choose a folder to scan.
+2. The system calculates SHA256 hashes for each file.
+3. Compares hashes with known malware signatures from a local DB (`.json`).
+4. Optionally performs deep scanning of subdirectories.
+5. Displays real-time scan progress with animated bar.
+6. Generates log output in the UI for each file.
+7. Allows safe deletion of detected malware.
+
+---
+
+## 📁 **Project Structure**
+
+```
+DefenX/
+│
+├── DefenX.py                # Main application script
+├── hash_database.json       # Example malware hash DB (optional)
+└── README.md                # Documentation
+```
+
+---
+
+## 💾 **How to Run**
+
+1. **Install Python 3.10+**
+2. Run in terminal:
+
+   ```bash
+   python DefenX.py
+   ```
+3. Wait for the splash screen to finish (3 seconds).
+4. Start scanning any folder using “Quick Scan” or “Full Scan”.
+
+---
+
+## 🧪 **For Demo Testing**
+
+You can create a **fake malware sample hash DB** using:
+
+```bash
+python DefenX.py → Menu (⋮) → "✍ Save Example DB"
+
+Then scan any folder and it will simulate detection for demo hashes.
+
+
+## ⚠️ Disclaimer
+
+> This is an **educational simulation project**.
+> It does **not** provide real malware protection — it’s meant to demonstrate antivirus concepts only.
+> Do **not** use this as a replacement for actual antivirus software.
+
